@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Pon Mystica Fathima",
+    "specialty": "Cardiology",
+    "verified": true,
+    "rating": 4.8,
+    "email": "alice@hospital.com"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Indhuupriya",
+    "specialty": "Neurology",
+    "verified": false,
+    "rating": 3.2,
+    "email": "bob@clinic.com"
+  },
+  {
+    "id": 3,
+    "name": "Dr . Muthupriya",
+    "specialty": "Pediatrics",
+    "verified": true,
+    "rating": 4.9,
+    "email": "carol@peds.com"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Jessymol",
+    "specialty": "Dermatology",
+    "verified": true,
+    "rating": 4.6,
+    "email": "david@skin.com"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Nithisha",
+    "specialty": "Orthopedics",
+    "verified": false,
+    "rating": 4.1,
+    "email": "emily@bones.com"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Aswin krithick",
+    "specialty": "Psychiatry",
+    "verified": true,
+    "rating": 4.7,
+    "email": "frank@mind.com"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Bivin",
+    "specialty": "Ophthalmology",
+    "verified": true,
+    "rating": 4.5,
+    "email": "grace@eyes.com"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Rajendran",
+    "specialty": "Gastroenterology",
+    "verified": false,
+    "rating": 3.9,
+    "email": "henry@gut.com"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Geetha",
+    "specialty": "Endocrinology",
+    "verified": true,
+    "rating": 4.9,
+    "email": "isabella@hormones.com"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Subiksha",
+    "specialty": "Pulmonology",
+    "verified": false,
+    "rating": 4.0,
+    "email": "jack@lungs.com"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Ajith Abhinav",
+    "specialty": "Rheumatology",
+    "verified": true,
+    "rating": 4.4,
+    "email": "kira@joints.com"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Liam O'Connor",
+    "specialty": "Urology",
+    "verified": true,
+    "rating": 4.2,
+    "email": "liam@kidney.com"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Mia Lopez",
+    "specialty": "Oncology",
+    "verified": false,
+    "rating": 4.3,
+    "email": "mia@cancer.com"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Noah Singh",
+    "specialty": "Nephrology",
+    "verified": true,
+    "rating": 4.6,
+    "email": "noah@kidneys.com"
+  },
+  {
+    "id": 15,
+    "name": "Dr. Olivia Martinez",
+    "specialty": "Allergy and Immunology",
+    "verified": true,
+    "rating": 4.7,
+    "email": "olivia@allergy.com"
+  }
+]

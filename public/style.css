@@ -1,0 +1,227 @@
+/* Import Google Fonts (fallback if not in HTML) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Global Styles: Modern font, attractive gradient background with subtle medical pattern */
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd 0%, #f0f8ff 100%);
+    /* Subtle medical pattern overlay (remove background-image if too busy) */
+    background-image: 
+        radial-gradient(circle at 25% 25%, #d4edda 2px, transparent 2px),
+        radial-gradient(circle at 75% 75%, #c3e6cb 1px, transparent 1px);
+    background-size: 50px 50px;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Typography: Lighter, more readable */
+h1, h2, h3, h5, h6 {
+    font-weight: 600;
+}
+p {
+    font-weight: 400;
+}
+
+/* Card Enhancements: Deeper shadows, rounded, subtle glow on hover */
+.card {
+    border: none;
+    border-radius: 20px; /* More rounded */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); /* Deeper shadow */
+    transition: all 0.3s ease;
+    overflow: hidden; /* For rounded corners on children */
+}
+.card:hover {
+    transform: translateY(-5px); /* Lift on hover */
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15); /* Glow effect */
+}
+
+/* Button Enhancements: Gradient, icons, pulse animation */
+.btn {
+    border-radius: 30px; /* Pill-shaped */
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border: none;
+}
+.btn-success {
+    background: linear-gradient(45deg, #28a745, #1e7e34);
+    border: none;
+}
+.btn-info {
+    background: linear-gradient(45deg, #17a2b8, #117a8b);
+    border: none;
+}
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.btn:active {
+    transform: translateY(0);
+}
+/* Pulse animation for buttons */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(0, 123, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 123, 255, 0); }
+}
+.btn-primary:hover, .btn-success:hover, .btn-info:hover {
+    animation: pulse 1.5s infinite;
+}
+
+/* Form Inputs: Smooth focus, icons */
+.form-control {
+    border-radius: 15px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    transform: scale(1.02); /* Subtle zoom */
+}
+.form-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+/* Navbar: Glassmorphism effect */
+.navbar {
+    background: rgba(0, 123, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Hero Section (Dashboard Welcome) */
+.hero-section {
+    background: linear-gradient(135deg, #007bff, #28a745) !important;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 123, 255, 0.3);
+    animation: fadeInUp 0.8s ease-out;
+    color: white;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Doctor Cards: Green gradient, icons, hover scale */
+.doctor-card {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    border-left: 5px solid #28a745;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+.doctor-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(40, 167, 69, 0.3);
+}
+.doctor-card i {
+    color: #28a745;
+}
+.text-success { color: #28a745 !important; }
+
+/* Chat Section: Enhanced bubbles, avatars, timestamps */
+#chatSection {
+    animation: slideInRight 0.5s ease-out;
+}
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+#chatMessages {
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 20px;
+    padding: 20px;
+    height: 400px; /* Taller for better UX */
+    overflow-y: auto;
+    scrollbar-width: thin; /* Slim scrollbar */
+}
+#chatMessages::-webkit-scrollbar {
+    width: 6px;
+}
+#chatMessages::-webkit-scrollbar-thumb {
+    background: #007bff;
+    border-radius: 10px;
+}
+/* Chat Bubbles: User (right, blue), Doctor (left, green) */
+.user-message {
+    background: linear-gradient(45deg, #007bff, #0056b3) !important;
+    color: white;
+    margin-left: auto;
+    max-width: 70%;
+    border-bottom-right-radius: 5px;
+}
+.doctor-message {
+    background: linear-gradient(45deg, #d4edda, #c3e6cb) !important;
+    color: #495057;
+    margin-right: auto;
+    max-width: 70%;
+    border-bottom-left-radius: 5px;
+}
+.message-bubble {
+    padding: 12px 16px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    position: relative;
+    animation: fadeIn 0.3s ease-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.message-time {
+    font-size: 0.75rem;
+    color: #6c757d;
+    margin-top: 5px;
+}
+/* Avatars (simple circles) */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: 0 10px;
+    display: inline-block;
+    text-align: center;
+    line-height: 40px;
+    font-size: 1.2rem;
+}
+.user-avatar { background: #007bff; }
+.doctor-avatar { background: #28a745; }
+
+/* Alerts: Rounded, animated */
+.alert {
+    border-radius: 15px;
+    border: none;
+    animation: slideDown 0.5s ease-out;
+}
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Loading Spinner: Custom medical-themed */
+.spinner-border {
+    color: #007bff;
+}
+
+/* Mobile Responsiveness Tweaks */
+@media (max-width: 768px) {
+    .card { margin-bottom: 20px; }
+    #chatMessages { height: 300px; }
+    .hero-section { padding: 20px; }
+    .container { padding: 10px; }
+}
